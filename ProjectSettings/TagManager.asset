@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Coins
+  - Land
+  - Enemy
+  - Obstacles
+  - Node
+  - Hint
+  - Letter
+  - CirclePoint
+  - LineRenderer
+  - TracingPoint
+  - ClickArea
+  - Background
+  - Audio
+  - LineDrawer
+  - Ground
+  - 'Coins '
+  - Manager
+  - Card
+  - UIButton
+  - SoundOff
+  - SoundOn
+  - Base
+  - Build
+  - DeadZone
+  - Holder
+  - Ground
+  - BackGroundCamera
+  - SmallCoins
+  - BigCoins
+  - Sky
+  - Splash
+  - Easter
+  - CountingArea
+  - PizzaArea
+  - item1
+  - item2
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 4049813725
+    locked: 0
+  - name: midground
+    uniqueID: 694594141
+    locked: 0
+  - name: forground
+    uniqueID: 1001729319
+    locked: 0

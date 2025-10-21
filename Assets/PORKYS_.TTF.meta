@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: 921248c184a6d724caba76e29ccae018
+timeCreated: 1521556814
+licenseType: Free
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: Porky's
+  fontNames:
+  - Porky's
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: e01da890cdc99c944a87fa90fa9e1626, type: 3}
+  - {fileID: 12800000, guid: e36753e792a95b442af0931df23abe22, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

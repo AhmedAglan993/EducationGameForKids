@@ -1,0 +1,38 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2017
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Temo_Temp", "Temo_Temp.csproj", "{B1268A10-9C27-6F84-A38E-E6D6DB29DB86}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Temo_Temp.Plugins", "Temo_Temp.Plugins.csproj", "{A313BD5B-644E-7264-D534-B741B2BFCABC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Temo_Temp.Editor", "Temo_Temp.Editor.csproj", "{D6532764-5756-7C73-3EE7-200AA31CE611}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Temo_Temp.Editor.Plugins", "Temo_Temp.Editor.Plugins.csproj", "{DCB58B2C-F1BF-330E-62CE-D1668DF17AD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1268A10-9C27-6F84-A38E-E6D6DB29DB86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1268A10-9C27-6F84-A38E-E6D6DB29DB86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1268A10-9C27-6F84-A38E-E6D6DB29DB86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1268A10-9C27-6F84-A38E-E6D6DB29DB86}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A313BD5B-644E-7264-D534-B741B2BFCABC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A313BD5B-644E-7264-D534-B741B2BFCABC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A313BD5B-644E-7264-D534-B741B2BFCABC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A313BD5B-644E-7264-D534-B741B2BFCABC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6532764-5756-7C73-3EE7-200AA31CE611}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6532764-5756-7C73-3EE7-200AA31CE611}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6532764-5756-7C73-3EE7-200AA31CE611}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6532764-5756-7C73-3EE7-200AA31CE611}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCB58B2C-F1BF-330E-62CE-D1668DF17AD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCB58B2C-F1BF-330E-62CE-D1668DF17AD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCB58B2C-F1BF-330E-62CE-D1668DF17AD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCB58B2C-F1BF-330E-62CE-D1668DF17AD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

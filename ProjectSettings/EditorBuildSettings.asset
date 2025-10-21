@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Scenes/Splash.unity
+    guid: 176502673b38b27438efb22fdf4819f7
+  - enabled: 1
+    path: Assets/_Scenes/MainMenu.unity
+    guid: 5dbc5ab1bb7710c4c9fbeb0b854956df
+  - enabled: 1
+    path: Assets/_Scenes/Arabic.unity
+    guid: 7792ad56b2ca26e48b6e15833be2b0a6
+  - enabled: 1
+    path: Assets/_Scenes/Blocks.unity
+    guid: 5df42946fc01e0b4695e331f2404635a
+  - enabled: 1
+    path: Assets/_Scenes/AlphabetWriting.unity
+    guid: eb37ecedd1e5f4acaa4364533b118a95
+  - enabled: 1
+    path: Assets/_Scenes/EnglishNumbers.unity
+    guid: 237361b6798f2d444843b05abc53d08d
+  - enabled: 1
+    path: Assets/_Scenes/ArabicNumbers.unity
+    guid: 768a1b4c47cab724a83e71e7701294d0
+  - enabled: 1
+    path: Assets/_Scenes/Memory.unity
+    guid: 60f01d5bd9e3cc44bb82a13154e40561
+  - enabled: 1
+    path: Assets/_Scenes/TemoMazeLevelTwo.unity
+    guid: 551d9ffad709f3540816e028e75ca489
+  - enabled: 1
+    path: Assets/_Scenes/1LearnToCountMain.unity
+    guid: 97868c5b009a9314b8afdce5b40efc68
+  - enabled: 1
+    path: Assets/_Scenes/LearnToCount.unity
+    guid: a1afb6cf5fd83094bbd8420b26a60a84
+  - enabled: 1
+    path: Assets/_Scenes/1PizzaCounterMainMenu.unity
+    guid: cd576a7382fb44e4b9f502a96ac8c765
+  - enabled: 1
+    path: Assets/_Scenes/SeaOfNumbersMainScreen.unity
+    guid: b37eb4eb5a5069649b04db48be94399c
+  - enabled: 1
+    path: Assets/_Scenes/PizzaCounter.unity
+    guid: 955f7b73ffc19534dabed27bdb7e6fe7
+  - enabled: 1
+    path: Assets/_Scenes/SeaOfNumberGame.unity
+    guid: d690b265569f96e43aa97a123ca2334c
+  - enabled: 1
+    path: Assets/_Scenes/TemoMazeLevelThree.unity
+    guid: c7b0ffa2d29e49444a31cf3db9c2480a
+  m_configObjects: {}

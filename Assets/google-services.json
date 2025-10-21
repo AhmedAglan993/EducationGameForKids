@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "764349154065",
+    "firebase_url": "https://temoland-179210.firebaseio.com",
+    "project_id": "temoland-179210",
+    "storage_bucket": "temoland-179210.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:764349154065:android:59ce0bf54e9759d2",
+        "android_client_info": {
+          "package_name": "com.Approcks.TemoLand"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "764349154065-7vtkpcjcu96oqkm3gclvl72s53t0rab9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Approcks.TemoLand",
+            "certificate_hash": "5389b80e5865ced634a37f69e43ee3277e05d293"
+          }
+        },
+        {
+          "client_id": "764349154065-5mmgoc7pmff2d0i3jd43pa865o4nrr7l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.Approcks.TemoLand",
+            "certificate_hash": "9ad01d15c1eb366870a3e4aba90c50b170cca7e6"
+          }
+        },
+        {
+          "client_id": "764349154065-o6dj3tpofsghqd7m3mutqcciu315866b.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0EJmLpSjH0wd9QUJTeUz8yGO9bWAWls0"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "764349154065-o6dj3tpofsghqd7m3mutqcciu315866b.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
